@@ -1,1 +1,33 @@
+1. Stakeholder Identification
 
+Stakeholders are the people who are directly or indirectly involved in the system.
+Sr. No.	Stakeholder	Role and Responsibility
+1	Admin	Manages the entire system and user accounts.
+2	Teacher	Enters and updates student marks.
+3	Student	Views results and marks.
+4	Principal	Monitors student performance and reports.
+5	Exam Department	Manages examinations and result records.
+6	Parent	Checks student academic performance.
+2. User Story Creation
+
+User stories are short descriptions of system requirements from the user's point of view.
+
+    As an Admin, I want to manage user accounts, so that only authorized users can access the system.
+
+    As a Teacher, I want to enter student marks, so that student results can be generated.
+
+    As a Student, I want to view my results, so that I can check my academic performance.
+
+    As a Principal, I want to view result reports, so that I can monitor overall student performance.
+
+    As an Exam Department user, I want to manage examination details, so that exam records remain organized.
+
+    As a Student, I want to download my result, so that I can keep a copy for future reference.
+
+    As a Teacher, I want to update marks, so that incorrect entries can be corrected.
+
+    As a Parent, I want to view my child's result, so that I can track academic progress.
+
+    As an Admin, I want to generate reports, so that I can maintain academic records.
+
+    As a Student, I want to log in securely, so that my result information remains private.
