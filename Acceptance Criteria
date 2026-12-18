@@ -1,0 +1,31 @@
+Acceptance criteria(Given-When- Then)
+
+User Story 1:Admin Login
+Given:Admin has a valid username and password
+When:Admin enters login details.
+Then:The system allows Admin to access the dashboard.
+
+User Story 2:Enter Student Marks
+Given:Teacher is Logged into the system.
+When:Teacher enters student marks.
+Then:The system saves the marks successfully.
+
+User Story 3: View Student Results
+- Given: Student is logged into the system.
+- When: Student clicks on the View Result option.
+- Then: The system displays the student's result.
+
+User Story 4: Generate Result Reports
+- Given: Principal has access to the system.
+- When: Principal selects a class and semester.
+- Then: The system displays the result report.
+
+User Story 5: Download Result
+- Given: Student result is available.
+- When: Student clicks on Download Result.
+- Then: The system downloads the result in PDF format.
+
+User Story 6: Update Student Marks
+- Given: Teacher is authorized to update marks.
+- When: Teacher modifies the marks and saves them.
+- Then: The system updates the student marks successfully.
